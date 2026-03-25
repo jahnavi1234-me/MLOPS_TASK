@@ -1,0 +1,76 @@
+2026-03-25 11:37:52,005 - INFO - Job started
+2026-03-25 11:37:52,005 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:37:52,005 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 28, in load_data
+    raise FileNotFoundError(f"{input_path} not found")
+FileNotFoundError: data.csv not found
+2026-03-25 11:46:32,335 - INFO - Job started
+2026-03-25 11:46:32,335 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:46:32,366 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 11:48:10,670 - INFO - Job started
+2026-03-25 11:48:10,670 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:48:10,702 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 11:55:42,884 - INFO - Job started
+2026-03-25 11:55:42,884 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:55:42,917 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 11:57:17,204 - INFO - Job started
+2026-03-25 11:57:17,211 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:57:17,236 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 11:57:24,711 - INFO - Job started
+2026-03-25 11:57:24,711 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 11:57:24,738 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 12:01:50,182 - INFO - Job started
+2026-03-25 12:01:50,184 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 12:01:50,233 - ERROR - Error during job
+Traceback (most recent call last):
+  File "D:\projects\mlops_task\run.py", line 59, in main
+    df = load_data(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\mlops_task\run.py", line 33, in load_data
+    raise ValueError("'close' column missing in CSV")
+ValueError: 'close' column missing in CSV
+2026-03-25 12:05:28,884 - INFO - Job started
+2026-03-25 12:05:28,891 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-03-25 12:05:28,924 - INFO - Data loaded: 10000 rows
+2026-03-25 12:05:28,933 - INFO - Signal computed
+2026-03-25 12:05:28,934 - INFO - Metrics written: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 50, 'seed': 42, 'status': 'success'}
+2026-03-25 12:05:28,934 - INFO - Job finished successfully
